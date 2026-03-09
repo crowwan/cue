@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-03-09T11:06:09.373Z",
+  "activeFeatures": [
+    "(tabs)"
+  ],
+  "primaryFeature": "(tabs)",
+  "features": {
+    "(tabs)": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-09T11:05:39.836Z",
+        "lastUpdated": "2026-03-09T11:06:09.373Z"
+      },
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/app/(tabs)/_layout.tsx"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-03-09T09:55:58.281Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-03-09T11:06:09.373Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-03-09T11:05:39.836Z",
+      "feature": "(tabs)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:05:41.672Z",
+      "feature": "(tabs)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:05:43.666Z",
+      "feature": "(tabs)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:05:52.671Z",
+      "feature": "(tabs)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:06:02.259Z",
+      "feature": "(tabs)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:06:09.373Z",
+      "feature": "(tabs)",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}
