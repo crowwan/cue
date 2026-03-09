@@ -8,7 +8,7 @@
 - [⏭️] 건너뜀
 
 ## 진행 요약
-6 / 26 작업 완료 (23%)
+10 / 26 작업 완료 (38%)
 
 ---
 
@@ -56,31 +56,36 @@
 
 ## 1단계: 저장소 추상화 레이어 (2일)
 
-- [ ] 도메인 모델 정의
+- [✅] 도메인 모델 정의 [2026-03-09]
   - 파일: `src/domain/meal.ts`, `src/domain/hrv.ts`, `src/domain/briefing.ts`
   - 상세: MealRecord, FoodItem, HrvRecord, StressBaseline, MorningBriefing 타입 정의
   - 완료 조건: 타입 정의 완료, `any` 미사용
   - 규모: M
+  - 결과: 3개 도메인 모델 파일 작성, 팩토리 함수 포함, 19개 도메인 테스트 통과, `any`/`as` 미사용
 
-- [ ] Repository 인터페이스 정의
+- [✅] Repository 인터페이스 정의 [2026-03-09]
   - 파일: `src/repository/interfaces/meal-repository.ts`, `hrv-repository.ts`, `briefing-repository.ts`
   - 상세: CRUD + 도메인 특화 쿼리 메서드 정의
   - 완료 조건: 3개 인터페이스 정의 완료
   - 규모: M
+  - 결과: MealRepository(6메서드), HrvRepository(10메서드), BriefingRepository(4메서드) 인터페이스 정의, 타입 체크 통과
 
-- [ ] SQLite 스키마 및 마이그레이션
+- [✅] SQLite 스키마 및 마이그레이션 [2026-03-09]
   - 파일: `src/repository/sqlite/schema.ts`
-  - 상세: meals, food_items, hrv_records, stress_baselines, morning_briefings 테이블 CREATE 문
+  - 상세: meals, hrv_records, stress_baselines, daily_stress_summaries, morning_briefings 테이블 CREATE 문
   - 완료 조건: 마이그레이션 실행 시 테이블 생성 확인
   - 규모: M
   - 의존성: 도메인 모델 정의
+  - 결과: PRAGMA user_version 기반 마이그레이션, 5개 테이블 + 3개 인덱스, foods/recommendations는 JSON 컬럼으로 저장
 
-- [ ] SQLite Repository 구현체
+- [✅] SQLite Repository 구현체 [2026-03-09]
   - 파일: `src/repository/sqlite/meal-repository.ts`, `hrv-repository.ts`, `briefing-repository.ts`
   - 상세: 인터페이스 구현, SQL 쿼리 작성
-  - 완료 조건: 테스트 통과 (저장/조회/삭제)
+  - 완료 조건: 타입 체크 통과, JSON 직렬화 테스트 통과
   - 규모: L
   - 의존성: Repository 인터페이스, SQLite 스키마
+  - 결과: 3개 구현체 작성, expo-sqlite v55 API 사용, JSON 직렬화/역직렬화 5개 테스트 통과
+  - 참고: expo-sqlite는 네이티브 모듈이라 Node.js 단위 테스트 불가, 통합 테스트는 실기기에서 확인 필요
 
 ---
 

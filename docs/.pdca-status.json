@@ -1,8 +1,13 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-03-09T11:06:09.373Z",
+  "lastUpdated": "2026-03-09T11:18:07.326Z",
   "activeFeatures": [
-    "(tabs)"
+    "(tabs)",
+    "cue",
+    "__tests__",
+    "domain",
+    "interfaces",
+    "sqlite"
   ],
   "primaryFeature": "(tabs)",
   "features": {
@@ -18,6 +23,71 @@
         "lastUpdated": "2026-03-09T11:06:09.373Z"
       },
       "lastFile": "/Users/kimjin-wan/Works/personal/cue/app/(tabs)/_layout.tsx"
+    },
+    "cue": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-09T11:13:48.465Z",
+        "lastUpdated": "2026-03-09T11:13:48.465Z"
+      },
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/jest.config.js"
+    },
+    "__tests__": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-09T11:14:18.190Z",
+        "lastUpdated": "2026-03-09T11:18:07.326Z"
+      },
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/src/repository/sqlite/__tests__/serialization.test.ts"
+    },
+    "domain": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-09T11:15:19.079Z",
+        "lastUpdated": "2026-03-09T11:15:41.051Z"
+      },
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/src/domain/briefing.ts"
+    },
+    "interfaces": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-09T11:15:56.632Z",
+        "lastUpdated": "2026-03-09T11:16:09.885Z"
+      },
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/src/repository/interfaces/briefing-repository.ts"
+    },
+    "sqlite": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-09T11:16:34.435Z",
+        "lastUpdated": "2026-03-09T11:17:31.082Z"
+      },
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/src/repository/sqlite/briefing-repository.ts"
     }
   },
   "pipeline": {
@@ -28,7 +98,7 @@
   "session": {
     "startedAt": "2026-03-09T09:55:58.281Z",
     "onboardingCompleted": false,
-    "lastActivity": "2026-03-09T11:06:09.373Z"
+    "lastActivity": "2026-03-09T11:18:07.326Z"
   },
   "history": [
     {
@@ -64,6 +134,96 @@
     {
       "timestamp": "2026-03-09T11:06:09.373Z",
       "feature": "(tabs)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:13:48.465Z",
+      "feature": "cue",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:14:18.190Z",
+      "feature": "__tests__",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:14:34.570Z",
+      "feature": "__tests__",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:14:58.868Z",
+      "feature": "__tests__",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:15:19.079Z",
+      "feature": "domain",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:15:28.553Z",
+      "feature": "domain",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:15:41.051Z",
+      "feature": "domain",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:15:56.632Z",
+      "feature": "interfaces",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:16:03.757Z",
+      "feature": "interfaces",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:16:09.885Z",
+      "feature": "interfaces",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:16:34.435Z",
+      "feature": "sqlite",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:16:51.121Z",
+      "feature": "sqlite",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:17:13.397Z",
+      "feature": "sqlite",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:17:31.082Z",
+      "feature": "sqlite",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:18:07.326Z",
+      "feature": "__tests__",
       "phase": "do",
       "action": "updated"
     }
