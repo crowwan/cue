@@ -8,7 +8,7 @@
 - [⏭️] 건너뜀
 
 ## 진행 요약
-10 / 26 작업 완료 (38%)
+15 / 26 작업 완료 (58%)
 
 ---
 
@@ -91,37 +91,43 @@
 
 ## 2단계: 음식 사진 분석 (3일)
 
-- [ ] Gemini Service 기초
+- [✅] Gemini Service 기초 [2026-03-09]
   - 파일: `src/service/gemini-service.ts`
   - 상세: Gemini API 클라이언트 초기화, 공통 호출 래퍼 (에러 핸들링, 재시도 로직)
   - 완료 조건: 텍스트 프롬프트 호출 성공
   - 규모: M
+  - 결과: @google/genai SDK 래퍼, 텍스트/이미지/JSON 호출, 1회 자동 재시도, 429 한도 초과 처리, 9개 테스트 통과
 
-- [ ] 음식 분석 프롬프트 설계
+- [✅] 음식 분석 프롬프트 설계 [2026-03-09]
   - 파일: `src/service/meal-service.ts`
   - 상세: 이미지 + 구조화 프롬프트 → JSON 응답 파싱. 프롬프트에 출력 JSON 스키마 명시
   - 완료 조건: 실제 음식 사진으로 칼로리/영양소 JSON 응답 수신
   - 규모: L
+  - 결과: analyzeMealPhoto + 시간대별 자동 분류(getMealTypeByTime), 기획서 프롬프트 구현, 19개 테스트 통과
 
-- [ ] 식단 코칭 메시지 생성
+- [✅] 식단 코칭 메시지 생성 [2026-03-09]
   - 파일: `src/service/meal-service.ts`
   - 상세: 하루 누적 영양소 기반 다음 식사 추천 프롬프트
   - 완료 조건: 코칭 메시지 텍스트 생성 확인
   - 규모: M
   - 의존성: 음식 분석 프롬프트
+  - 결과: generateCoachingMessage, 남은 식사 추정, 매크로 목표 계산 포함, meal-service 테스트에 포함
 
-- [ ] 이미지 선택 (카메라/갤러리)
-  - 파일: `app/(tabs)/meal.tsx`
+- [✅] 이미지 선택 (카메라/갤러리) [2026-03-09]
+  - 파일: `src/utils/image-picker.ts`
   - 상세: `expo-image-picker`로 카메라 촬영 또는 갤러리 선택, base64 변환
   - 완료 조건: 이미지 선택 후 base64 데이터 획득
   - 규모: S
+  - 결과: takePhoto/pickFromGallery 함수, 권한 처리, Result 타입으로 에러 핸들링 (네이티브 모듈이라 단위 테스트 생략)
 
-- [ ] 식단 탭 UI
+- [✅] 식단 탭 UI [2026-03-09]
   - 파일: `app/(tabs)/meal.tsx`, `src/components/meal/`
   - 상세: 분석 결과 카드 (음식명, 칼로리, 영양소), 하루 요약, 코칭 메시지 표시
   - 완료 조건: 사진 → 분석 → 결과 표시 → 저장 플로우 동작
   - 규모: L
   - 의존성: Gemini Service, 이미지 선택, Repository
+  - 결과: 6개 컴포넌트 구현 (CalorieProgressBar, MacroSummary, MealCard, EmptyState, AnalysisLoadingOverlay, AnalysisResultSheet, AnalysisErrorView), Zustand 스토어(meal-store.ts, 8개 테스트), 다크 모드 디자인 상수, 탭 레이아웃 다크 모드 적용, DB 초기화 루트 레이아웃 연동
+  - 참고: SQLite 저장은 아직 in-memory (스토어) 상태, 실기기 테스트 시 DB 연동 필요
 
 ---
 

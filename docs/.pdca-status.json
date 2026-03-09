@@ -1,13 +1,17 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-03-09T11:18:07.326Z",
+  "lastUpdated": "2026-03-09T11:30:30.270Z",
   "activeFeatures": [
     "(tabs)",
     "cue",
     "__tests__",
     "domain",
     "interfaces",
-    "sqlite"
+    "sqlite",
+    "service",
+    "store",
+    "constants",
+    "meal"
   ],
   "primaryFeature": "(tabs)",
   "features": {
@@ -20,7 +24,7 @@
       "documents": {},
       "timestamps": {
         "started": "2026-03-09T11:05:39.836Z",
-        "lastUpdated": "2026-03-09T11:06:09.373Z"
+        "lastUpdated": "2026-03-09T11:30:30.270Z"
       },
       "lastFile": "/Users/kimjin-wan/Works/personal/cue/app/(tabs)/_layout.tsx"
     },
@@ -33,9 +37,9 @@
       "documents": {},
       "timestamps": {
         "started": "2026-03-09T11:13:48.465Z",
-        "lastUpdated": "2026-03-09T11:13:48.465Z"
+        "lastUpdated": "2026-03-09T11:30:21.194Z"
       },
-      "lastFile": "/Users/kimjin-wan/Works/personal/cue/jest.config.js"
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/app/_layout.tsx"
     },
     "__tests__": {
       "phase": "do",
@@ -46,9 +50,9 @@
       "documents": {},
       "timestamps": {
         "started": "2026-03-09T11:14:18.190Z",
-        "lastUpdated": "2026-03-09T11:18:07.326Z"
+        "lastUpdated": "2026-03-09T11:25:58.926Z"
       },
-      "lastFile": "/Users/kimjin-wan/Works/personal/cue/src/repository/sqlite/__tests__/serialization.test.ts"
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/src/store/__tests__/meal-store.test.ts"
     },
     "domain": {
       "phase": "do",
@@ -88,6 +92,58 @@
         "lastUpdated": "2026-03-09T11:17:31.082Z"
       },
       "lastFile": "/Users/kimjin-wan/Works/personal/cue/src/repository/sqlite/briefing-repository.ts"
+    },
+    "service": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-09T11:24:02.459Z",
+        "lastUpdated": "2026-03-09T11:25:11.152Z"
+      },
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/src/service/meal-service.ts"
+    },
+    "store": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-09T11:26:32.762Z",
+        "lastUpdated": "2026-03-09T11:26:32.762Z"
+      },
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/src/store/meal-store.ts"
+    },
+    "constants": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-09T11:27:16.754Z",
+        "lastUpdated": "2026-03-09T11:27:16.754Z"
+      },
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/src/constants/design.ts"
+    },
+    "meal": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-09T11:27:31.133Z",
+        "lastUpdated": "2026-03-09T11:29:19.644Z"
+      },
+      "lastFile": "/Users/kimjin-wan/Works/personal/cue/src/components/meal/MealCard.tsx"
     }
   },
   "pipeline": {
@@ -98,7 +154,7 @@
   "session": {
     "startedAt": "2026-03-09T09:55:58.281Z",
     "onboardingCompleted": false,
-    "lastActivity": "2026-03-09T11:18:07.326Z"
+    "lastActivity": "2026-03-09T11:30:30.270Z"
   },
   "history": [
     {
@@ -224,6 +280,120 @@
     {
       "timestamp": "2026-03-09T11:18:07.326Z",
       "feature": "__tests__",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:23:32.853Z",
+      "feature": "__tests__",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:24:02.459Z",
+      "feature": "service",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:24:34.619Z",
+      "feature": "__tests__",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:25:11.152Z",
+      "feature": "service",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:25:36.703Z",
+      "feature": "cue",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:25:58.926Z",
+      "feature": "__tests__",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:26:32.762Z",
+      "feature": "store",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:27:16.754Z",
+      "feature": "constants",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:27:31.133Z",
+      "feature": "meal",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:27:43.508Z",
+      "feature": "meal",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:27:57.893Z",
+      "feature": "meal",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:28:08.075Z",
+      "feature": "meal",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:28:20.438Z",
+      "feature": "meal",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:28:56.950Z",
+      "feature": "meal",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:29:07.216Z",
+      "feature": "meal",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:29:19.644Z",
+      "feature": "meal",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:30:07.085Z",
+      "feature": "(tabs)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:30:21.194Z",
+      "feature": "cue",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-09T11:30:30.270Z",
+      "feature": "(tabs)",
       "phase": "do",
       "action": "updated"
     }
