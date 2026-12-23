@@ -4,7 +4,7 @@
 - **이름**: Cue (적절한 타이밍에 신호를 주는 AI 생활 비서)
 - **AI 엔진**: Gemini 2.5 Flash (무료 티어)
 - **건강 데이터**: Apple HealthKit (HRV, 수면, 활동량)
-- **플랫폼**: 미정 (React Native vs Swift)
+- **플랫폼**: Swift 네이티브 iOS 로 전환하기로 정함(2026-03-09, `dev/active/cue-mvp/context.md`). 지금 코드는 전환 전의 React Native (Expo)
 
 ## 리서치 문서
 - `docs/research/01-gemini-api.md` - Gemini API 조사 결과
